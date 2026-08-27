@@ -10,19 +10,20 @@ import {
 
 
 const placement2024 = [
-  { name: "TCS Ninja", value: 5 },
+  { name: "TCS Ninja", value: 6 },
   { name: "TCS Digital", value: 2 },
-  { name: "Infosys", value: 2 },
-  { name: "Education Ltd", value: 3 },
-  { name: "Others", value: 3 },
+  { name: "TDP Vista", value: 3 },
+  { name: "Edustation Ltd", value: 3 },
+  { name: "Others", value: 10 },
 ];
 
 const placement2025 = [
-  { name: "TCS Ninja", value: 8 },
-  { name: "TCS Prime", value: 2 },
+  { name: "TCS Ninja", value: 11 },
+  { name: "TCS Prime", value: 3 },
+  { name: "TCS Digital", value: 3 },
   { name: "Infosys", value: 3 },
-  { name: "Education Ltd", value: 9 },
-  { name: "Others", value: 1 },
+  { name: "Edustation Ltd", value: 11 },
+  { name: "Others", value: 15 },
 ];
 
 const COLORS = [
@@ -31,6 +32,7 @@ const COLORS = [
   "#0ea5e9",
   "#2788ddff",
   "#3755cbff",
+  "#2347d7",
 ];
 
 
