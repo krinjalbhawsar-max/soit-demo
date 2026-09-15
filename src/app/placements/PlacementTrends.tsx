@@ -72,88 +72,88 @@ export default function PlacementTrends() {
         </div> */}
 
         {/* PIE CHARTS */}
-<div className="
+        <div className="
   grid grid-cols-1 gap-12
   md:grid-cols-2
 ">
-  {/* 2025 Pie */}
-  <div className="h-80">
-    <h3 className="mb-4 text-center font-semibold">
+          {/* 2025 Pie */}
+          <div className="h-80">
+            {/*<h3 className="mb-4 text-center font-semibold">
       2024–25 Placement Records
-    </h3>
+    </h3>*/}
 
-    <ResponsiveContainer width="100%" height="100%">
-      <PieChart>
-        <Pie
-          data={placement2025}
-          dataKey="value"
-          cx="50%"
-          cy="50%"
-          innerRadius={70}
-          outerRadius={110}
-        >
-          {placement2025.map((_, i) => (
-            <Cell key={i} fill={COLORS[i % COLORS.length]} />
-          ))}
-        </Pie>
+            <ResponsiveContainer width="100%" height="100%">
+              <PieChart>
+                <Pie
+                  data={placement2025}
+                  dataKey="value"
+                  cx="50%"
+                  cy="50%"
+                  innerRadius={70}
+                  outerRadius={110}
+                >
+                  {placement2025.map((_, i) => (
+                    <Cell key={i} fill={COLORS[i % COLORS.length]} />
+                  ))}
+                </Pie>
 
-        <text
-          x="50%"
-          y="50%"
-          textAnchor="middle"
-          dominantBaseline="middle"
-          className="fill-gray-800 font-semibold"
-        >
-          Total
-          <tspan x="50%" dy="1.4em" className="text-lg">
-            Students 60
-          </tspan>
-        </text>
+                <text
+                  x="50%"
+                  y="50%"
+                  textAnchor="middle"
+                  dominantBaseline="middle"
+                  className="fill-gray-800 font-semibold"
+                >
+                  Year
+                  <tspan x="50%" dy="1.4em" className="text-lg">
+                    2024-25
+                  </tspan>
+                </text>
 
-        <Tooltip />
-      </PieChart>
-    </ResponsiveContainer>
-  </div>
+                <Tooltip />
+              </PieChart>
+            </ResponsiveContainer>
+          </div>
 
-  {/* 2024 Pie */}
-  <div className="h-80">
-    <h3 className="mb-4 text-center font-semibold">
+          {/* 2024 Pie */}
+          <div className="h-80">
+            {/*<h3 className="mb-4 text-center font-semibold">
       2023–24 Placement Records
-    </h3>
+    </h3>*/}
 
-    <ResponsiveContainer width="100%" height="100%">
-      <PieChart>
-        <Pie
-          data={placement2024}
-          dataKey="value"
-          cx="50%"
-          cy="50%"
-          innerRadius={70}
-          outerRadius={110}
-        >
-          {placement2024.map((_, i) => (
-            <Cell key={i} fill={COLORS[i % COLORS.length]} />
-          ))}
-        </Pie>
+            <ResponsiveContainer width="100%" height="100%">
+              <PieChart>
+                <Pie
+                  data={placement2024}
+                  dataKey="value"
+                  cx="50%"
+                  cy="50%"
+                  innerRadius={70}
+                  outerRadius={110}
+                >
+                  {placement2024.map((_, i) => (
+                    <Cell key={i} fill={COLORS[i % COLORS.length]} />
+                  ))}
+                </Pie>
 
-        <text
-          x="50%"
-          y="50%"
-          textAnchor="middle"
-          dominantBaseline="middle"
-          className="fill-gray-800 font-semibold"
-        >
-          Total
-          <tspan x="50%" dy="1.4em" className="text-lg">
-            Students 50
-          </tspan>
-        </text>
+                <text
+                  x="50%"
+                  y="50%"
+                  textAnchor="middle"
+                  dominantBaseline="middle"
+                  className="fill-gray-800 font-semibold"
+                >
+                  Year
+                  <tspan x="50%" dy="1.4em" className="text-lg">
+                    2023-24
+                  </tspan>
+                </text>
 
-        <Tooltip />
-      </PieChart>
-    </ResponsiveContainer>
-  </div>
-</div>
+                <Tooltip />
+              </PieChart>
+            </ResponsiveContainer>
+          </div>
+        </div>
 
       </div>
     </section>
