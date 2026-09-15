@@ -8,7 +8,6 @@ import {
   ResponsiveContainer,
 } from "recharts";
 
-
 const placement2024 = [
   { name: "TCS Ninja", value: 6 },
   { name: "TCS Digital", value: 2 },
