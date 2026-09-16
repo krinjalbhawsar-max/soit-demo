@@ -53,7 +53,7 @@ export default function Message() {
             </div>
 
             <h3 className="mt-6 text-xl font-semibold text-blue-900">
-              Dr. Jitendra Aggrawal
+              Dr. Jitendra Agrawal
             </h3>
             <p className="mt-1 text-sm text-gray-600">Director, School of IT</p>
           </div>
