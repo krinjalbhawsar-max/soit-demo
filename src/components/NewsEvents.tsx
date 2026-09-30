@@ -2,8 +2,9 @@
 
 import { useState, useCallback } from "react";
 import Image from "next/image";
-import { Calendar } from "lucide-react";
+import { Calendar, Clock, MapPin, ExternalLink } from "lucide-react";
 import { newsItems } from "@/data/news_and_events/news";
+import { upcomingEvents } from "@/data/news_and_events/upcoming_events";
 import WorkInProgress from "@/components/WorkInProgress";
 
 export default function NewsEvents() {
@@ -138,13 +139,84 @@ export default function NewsEvents() {
               ))}
             </div>
           ) : (
-            <WorkInProgress
-              embedded
-              showActions={false}
-              title="Upcoming events are coming soon"
-              description="We are lining up the next set of SoIT events and will publish the full schedule here shortly."
-              expectedLaunch="Please check back soon for new event announcements and registration details."
-            />
+            <div
+              className="
+              grid grid-cols-1 gap-8 opacity-100 transition-opacity duration-300
+              md:grid-cols-2 lg:grid-cols-3
+            "
+            >
+              {upcomingEvents.map((event) => (
+                <div
+                  key={event.id}
+                  className="
+                    overflow-hidden rounded-lg bg-white shadow-md
+                    transition-shadow duration-300
+                    hover:shadow-lg
+                  "
+                >
+                  {event.image && (
+                    <div className="relative h-48 overflow-hidden bg-gray-200">
+                      <Image
+                        src={event.image}
+                        alt={event.title}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        className="
+                          object-cover transition-transform duration-300
+                          hover:scale-105
+                        "
+                        unoptimized
+                      />
+                    </div>
+                  )}
+                  <div className="p-6">
+                    {event.date && (
+                      <div
+                        className="
+                        mb-2 flex items-center text-sm text-gray-600
+                      "
+                      >
+                        <Calendar className="mr-1 size-4" />
+                        {event.date}
+                      </div>
+                    )}
+                    <h3 className="mb-2 text-xl font-semibold text-gray-900">
+                      {event.title}
+                    </h3>
+                    {event.excerpt && (
+                      <p className="mb-4 line-clamp-9 text-gray-700">
+                        {event.excerpt}
+                      </p>
+                    )}
+                    
+                    {(event.venue || event.link) && (
+                      <div className="mt-4 flex items-center justify-between text-sm text-gray-600 font-medium">
+                        {event.venue ? (
+                          <div className="flex items-center">
+                            <MapPin className="mr-2 size-4 text-red-600" />
+                            <span>{event.venue}</span>
+                          </div>
+                        ) : (
+                          <div />
+                        )}
+                        
+                        {event.link && (
+                          <a
+                            href={event.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center text-red-600 hover:text-red-700 transition-colors group"
+                            title="View Event Link"
+                          >
+                            <ExternalLink className="size-5 transition-transform group-hover:scale-110" />
+                          </a>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
           )}
         </div>
 
