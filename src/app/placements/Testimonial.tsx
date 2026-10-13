@@ -4,39 +4,39 @@ import { ChatBubbleLeftRightIcon } from "@heroicons/react/24/solid";
 
 const testimonialsData = [
   {
-    name: "Amit Verma",
-    designation: "Senior HR Manager",
+    name: "Ashish Sarkar",
+    designation: "Regional Head",
     company: "TCS",
     message:
-      "Students from this institute consistently demonstrate strong technical fundamentals and professionalism.",
+      "Work hard, have faith, build your skills, make strong resumes, look for opportunities outside campus as well. There is no shortcut to success.",
   },
   {
-    name: "Priya Mehta",
-    designation: "Talent Acquisition Lead",
-    company: "Deloitte",
+    name: "Shikha Tomar",
+    designation: "Growth Associate",
+    company: "Growthqai",
     message:
-      "The placement cell ensured a smooth recruitment process and quality candidates.",
+      "Your degree is the starting point, not the destination. Learn beyond the syllabus, follow industry trends, and keep upgrading yourself.",
   },
   {
-    name: "Rahul Khanna",
-    designation: "HR Business Partner",
-    company: "Infosys",
+    name: "Anuj Tiwari",
+    designation: "SWE",
+    company: "Cognizant",
     message:
-      "Industry-ready students with strong problem-solving skills.",
+      "Focus on building self brand and start preparing for the coming job market. During your Ist half phase of college life, make sure that you work on your soft skills like: decision making, understanding what is right or wrong, should be able to walk alone when no one is there.",
   },
   {
-    name: "Sneha Joshi",
-    designation: "Recruitment Manager",
-    company: "Capgemini",
+    name: "Smita Makwana",
+    designation: "Vice President",
+    company: "JPMorgan Chase & Co.",
     message:
-      "Well-coordinated placement process and disciplined students.",
+      "Your syllabus is the floor and the market specific learning is your target. College studies are your bare minimum, the market should value you. Keep your eyes and ears opened for the new trends that are coming.",
   },
   {
-    name: "Ankit Rao",
-    designation: "Talent Partner",
+    name: "Dheeraj Assudani",
+    designation: "Senior Technical Program Manager",
     company: "Amazon",
     message:
-      "Excellent academic grounding and adaptability among students.",
+      "I would urge all my juniors to make the best use of these 4 years. Study really really hard, participate in extra curricular activities, organize and participate in events, develop leadership skills, have fun, make friends, develop a strong alumni network, share positives about the institute.",
   },
 ];
 

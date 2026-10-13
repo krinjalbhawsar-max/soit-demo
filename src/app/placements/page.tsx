@@ -53,17 +53,17 @@ export default function PlacementsPage() {
         <div className="fade-up" data-tour="placements-message">
           <Message />
         </div>
-        <div className="fade-up" data-tour="placements-highlights">
+        {/*<div className="fade-up" data-tour="placements-highlights">
           <PlacementHighlight />
-        </div>
-        <div className="fade-up" data-tour="placements-trends">
+        </div>*/}
+        {/*<div className="fade-up" data-tour="placements-trends">
           <PlacementTrends />
-        </div>
+        </div>*/}
         {/* <div className="fade-up"><PlacementStatistics /></div> */}
         {/* commented out because for now only CSBS batch passed */}
-        <div className="fade-up" data-tour="placements-recruiters">
+        {/*<div className="fade-up" data-tour="placements-recruiters">
           <Recruiters />
-        </div>
+        </div>*/}
         <div className="fade-up" data-tour="placements-testimonials">
           <Testimonial />
         </div>
