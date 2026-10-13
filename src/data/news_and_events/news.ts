@@ -1,5 +1,13 @@
 export const newsItems = [
   {
+    id: 10,
+    title: "Engineering Physics: Science Exhibition",
+    date: "October 09, 2026",
+    excerpt:
+      "The School of IT (SOIT) at Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV) is organizing an Engineering Physics Science Exhibition for its first-year engineering students. This exhibition provides an active platform for 1st-year students from AIML and CSDS to showcase practical projects, develop problem-solving skills, and explore the applied side of engineering physics. Organized under the guidance of Mr. Aditya K Gangele (Physics Faculty), SOIT Department.",
+    image: "/assets/GalleryImages/Science-Exhibition.jpeg",
+  },
+  {
     id: 1,
     title: "AI Odyssey",
     date: "May 5, 2026",
