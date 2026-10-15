@@ -136,15 +136,18 @@ export default function MagazineFlipbook({
         // Dynamically import pdfjs-dist
         const pdfjsLib = await import("pdfjs-dist");
 
-        // Configure local worker for instant startup without external CDN latency
-        pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+        // Resolve the worker from the installed pdfjs-dist package.
+        pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
+          "pdfjs-dist/build/pdf.worker.min.mjs",
+          import.meta.url
+        ).toString();
 
         setLoadingProgress("Fetching magazine data...");
 
         // Fetch PDF as ArrayBuffer to avoid CORS issues with pdfjs internal XHR
         const targetPdfUrl =
           pdfUrl ||
-          "https://cdn.jsdelivr.net/gh/mohitbirla00000/document@main/magazines/bodhika-the-soit-gazette.pdf";
+          "https://cdn.githubraw.com/School-of-IT-RGPV-Bhopal/soit-website-docs-cdn/main/magazine/bodhika-the-soit-gazette.pdf";
         const response = await fetch(targetPdfUrl);
         if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
 

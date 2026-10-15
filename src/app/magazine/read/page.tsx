@@ -14,7 +14,7 @@ function MagazineReaderContent() {
     <div className="min-h-screen -mt-20 bg-slate-50 py-2 px-1 sm:px-4 lg:px-6 flex flex-col justify-center items-center">
       <div className="w-full max-w-[98vw] 2xl:max-w-[1700px]">
         <MagazineFlipbook
-          pdfUrl="https://cdn.jsdelivr.net/gh/mohitbirla00000/document@main/magazines/bodhika-the-soit-gazette.pdf"
+          pdfUrl="https://cdn.githubraw.com/School-of-IT-RGPV-Bhopal/soit-website-docs-cdn/main/magazine/bodhika-the-soit-gazette.pdf"
           title="BODHIKA"
           initialPage={initialPage}
         />
