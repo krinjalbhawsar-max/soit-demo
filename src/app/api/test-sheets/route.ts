@@ -1,26 +1,27 @@
 // Test endpoint to debug Google Sheets connection
 import { NextResponse } from 'next/server';
-import { getAlumniData } from "@lib/alumniFetcher";
+import { getAlumni } from "@lib/alumniFetcher";
+import { alumniConfig } from "@lib/alumniConfig";
 
 export async function GET() {
   try {
     console.log('Testing Google Sheets connection...');
     console.log('Env vars present:', {
-      hasClientEmail: !!process.env.GOOGLE_CLIENT_EMAIL,
-      hasPrivateKey: !!process.env.GOOGLE_PRIVATE_KEY,
-      hasSpreadsheetId: !!process.env.GOOGLE_SPREADSHEET_ID,
-      spreadsheetId: process.env.GOOGLE_SPREADSHEET_ID,
+      hasAlumniSheetUrl: !!process.env.NEXT_PUBLIC_ALUMNI_SHEET_URL,
+      alumniSheetUrl: process.env.NEXT_PUBLIC_ALUMNI_SHEET_URL ? '✓ Configured' : '✗ Not set',
+      configuredSheetUrl: alumniConfig.sheetUrl ? '✓ Configured' : '✗ Not set',
     });
 
-    const alumni = await getAlumniData();
+    const alumni = await getAlumni();
     
     return NextResponse.json({
       success: true,
       count: alumni.length,
+      usingFallback: !alumniConfig.sheetUrl,
       alumni: alumni,
       message: alumni.length === 0 
-        ? 'Connection successful but no published alumni found. Check Status column in sheet.'
-        : `Found ${alumni.length} published alumni`,
+        ? 'No alumni found. Check published sheet or Active column.'
+        : `Found ${alumni.length} alumni records`,
     });
   } catch (error) {
     console.error('Test endpoint error:', error);
